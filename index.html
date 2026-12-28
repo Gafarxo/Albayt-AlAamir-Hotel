@@ -1,220 +1,151 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Albayt Al-Aamir</title>
-    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
-
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#22352c">
+  <meta name="description" content="Discover Albayt Al-Aamir, a Sudanese-inspired retreat shaped by thoughtful hospitality, warm spaces and timeless comfort. Explore our rooms and experiences.">
+  <meta property="og:title" content="Albayt Al-Aamir | A warm welcome, a memorable stay">
+  <meta property="og:description" content="A distinctive hospitality experience inspired by the heart of Sudan.">
+  <meta property="og:type" content="website">
+  <title>Albayt Al-Aamir | A Warm Welcome, A Memorable Stay</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="main.js" defer></script>
 </head>
 <body>
-<!-- Header: navbar and hero -->
-<header>
-    <div class="container">
-      <img src="images/Albayt Al-Aamir.png" class="logo"></img>
-
-      <div class="menu-toggle" onclick="toggleMenu()">☰</div>
-
-      
-      <nav>
-        <ul class="nav-links">
-          <li><a href="#home">Home</a></li>
-          <li><a href="#about">About</a></li>
-          <li><a href="#rooms">Rooms</a></li>
-          <li><a href="#services">Services</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
-        <a href="#rooms" class="nav-btn">Explore Our Rooms</a>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#home" aria-label="Albayt Al-Aamir — home">
+        <span class="brand-mark" aria-hidden="true">A<span>✦</span></span>
+        <span class="brand-name">ALBAYT <small>AL-AAMIR</small></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Open navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#about">Our story</a>
+        <a href="#rooms">Rooms & suites</a>
+        <a href="#experiences">Experiences</a>
+        <a href="#contact">Contact</a>
+        <a class="button button-small button-outline nav-cta" href="#contact">Enquire about a stay <span aria-hidden="true">↗</span></a>
       </nav>
-      
     </div>
   </header>
 
-  <!-- Hero -->
-<section class="hero" id="home">
-    <div class="hero-content">
-      <h2>Welcome to <span>Albayt Al-Aamir</span> </h2>
-      <p>Experience the warmth, elegance, and soul of Sudanese hospitality</p>
-    </div>
-  </section>
+  <main id="main">
+    <section class="hero" id="home" aria-labelledby="hero-heading">
+      <div class="hero-overlay"></div>
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow eyebrow-light"><span class="line"></span> THE SPIRIT OF SUDANESE HOSPITALITY</p>
+          <h1 id="hero-heading">A place to feel <em>at home.</em></h1>
+          <p class="hero-description">Where genuine warmth, thoughtful details and timeless comfort come together. A stay inspired by the heart of Sudan.</p>
+          <div class="hero-actions">
+            <a class="button button-light" href="#rooms">Explore our rooms <span aria-hidden="true">↗</span></a>
+            <a class="text-link light-link" href="#about">Discover our story <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+        <div class="hero-side-label" aria-hidden="true">WELCOME TO ALBAYT AL-AAMIR &nbsp; • &nbsp; SUDANESE INSPIRED</div>
+      </div>
+      <div class="hero-bottom"><div class="container hero-bottom-inner"><span>AN INVITATION TO SLOW DOWN</span><a href="#about">SCROLL TO EXPLORE <span aria-hidden="true">↓</span></a></div></div>
+    </section>
 
-  <!-- Booking -->
-  <section class="booking-progress" id="booking">
-    <div class="step">
-      <i class="ri-user-add-line step-icon"></i>
-      <h3>REGISTRATION</h3>
-    </div>
-    <div class="step">
-      <i class="ri-shield-check-line step-icon"></i>
-      <h3>VERIFICATION</h3>
-    </div>
-    <div class="step">
-      <i class="ri-user-heart-line step-icon"></i>
-      <h3>CUSTOMER</h3>
-      <p>service</p>
-    </div>
-    <div class="step">
-      <i class="ri-door-open-line step-icon"></i>
-      <h3>Check out</h3>
-      
-    </div>
-  </section>
-  
-  
-  
-  <!-- About Section -->
-<section class="about" id="about">
+    <section class="intro section-padding" id="about" aria-labelledby="intro-heading">
+      <div class="container intro-grid">
+        <div class="intro-image-wrap">
+          <img src="images/about.jpg" alt="Inviting architecture and welcoming spaces at the hotel" width="900" height="1050" loading="lazy" decoding="async">
+          <div class="image-stamp"><span>WELCOME</span><strong>✦</strong><span>HOME</span></div>
+        </div>
+        <div class="intro-copy">
+          <p class="eyebrow"><span class="line"></span> A STORY ROOTED IN HOSPITALITY</p>
+          <h2 id="intro-heading">More than a stay.<br><em>A feeling of belonging.</em></h2>
+          <p class="lead">At Albayt Al-Aamir, hospitality is not simply a service — it is a heartfelt tradition.</p>
+          <p>Inspired by the richness of Sudanese culture, our space blends welcoming comfort with the character of home. From restful mornings to memorable evenings, every detail is an invitation to feel at ease.</p>
+          <a class="text-link" href="#experiences">Explore the experience <span aria-hidden="true">↗</span></a>
+          <div class="intro-signature">Warmth in every detail. <span>✦</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="rooms-section section-padding" id="rooms" aria-labelledby="rooms-heading">
+      <div class="container">
+        <div class="section-heading heading-split">
+          <div><p class="eyebrow"><span class="line"></span> YOUR SPACE TO UNWIND</p><h2 id="rooms-heading">Rooms made for <em>restful moments.</em></h2></div>
+          <p>Thoughtfully imagined spaces for every kind of visit, with inviting textures and room to make yourself at home.</p>
+        </div>
+        <div class="room-grid">
+          <article class="room-card">
+            <div class="room-media"><img src="images/room1.jpg" alt="Comfortable single guest room" loading="lazy" decoding="async"><span class="room-tag">FOR THE SOLO TRAVELLER</span></div>
+            <div class="room-details"><div><h3>Classic Room</h3><p>A cosy, considered retreat for peaceful nights and easy mornings.</p></div><a href="#contact" class="room-link" aria-label="Enquire about the Classic Room">↗</a></div>
+          </article>
+          <article class="room-card">
+            <div class="room-media"><img src="images/room2.jpg" alt="Inviting double guest room" loading="lazy" decoding="async"><span class="room-tag">ROOM TO SHARE</span></div>
+            <div class="room-details"><div><h3>Deluxe Room</h3><p>A welcoming space to settle in, reconnect and recharge.</p></div><a href="#contact" class="room-link" aria-label="Enquire about the Deluxe Room">↗</a></div>
+          </article>
+          <article class="room-card">
+            <div class="room-media"><img src="images/room3.jpg" alt="Spacious hotel suite" loading="lazy" decoding="async"><span class="room-tag">A LITTLE MORE SPACE</span></div>
+            <div class="room-details"><div><h3>Signature Suite</h3><p>Extra space, elegant details and the freedom to truly unwind.</p></div><a href="#contact" class="room-link" aria-label="Enquire about the Signature Suite">↗</a></div>
+          </article>
+        </div>
+        <p class="section-note">Room imagery is illustrative. Availability, amenities and rates are confirmed on enquiry.</p>
+      </div>
+    </section>
+
+    <section class="experience-section section-padding" id="experiences" aria-labelledby="experience-heading">
+      <div class="container experience-grid">
+        <div class="experience-copy">
+          <p class="eyebrow"><span class="line"></span> THE LITTLE THINGS MATTER</p>
+          <h2 id="experience-heading">Every moment, <em>beautifully considered.</em></h2>
+          <p>From shared meals to moments of stillness, discover the comforting touches that make a visit feel memorable.</p>
+          <div class="amenity-list">
+            <div class="amenity"><span class="amenity-icon" aria-hidden="true">✳</span><div><h3>Warm hospitality</h3><p>A genuine welcome, grounded in Sudanese tradition.</p></div></div>
+            <div class="amenity"><span class="amenity-icon" aria-hidden="true">◈</span><div><h3>Flavours of Sudan</h3><p>Discover the tastes and culture that inspire our story.</p></div></div>
+            <div class="amenity"><span class="amenity-icon" aria-hidden="true">✦</span><div><h3>Space to unwind</h3><p>Comfortable surroundings for quiet, unhurried moments.</p></div></div>
+          </div>
+        </div>
+        <div class="experience-images">
+          <img class="experience-main-img" src="images/resturant.jpg" alt="Restaurant dining space" loading="lazy" decoding="async">
+          <img class="experience-inset-img" src="images/swimming pool.jpg" alt="Swimming pool and relaxing hotel surroundings" loading="lazy" decoding="async">
+        </div>
+      </div>
+    </section>
+
+    <section class="quote-section" aria-label="Hospitality philosophy">
+      <div class="container quote-inner"><span class="quote-mark" aria-hidden="true">“</span><p>Hospitality is the art of making someone feel they <em>belong.</em></p><span class="quote-caption">THE ALBAYT AL-AAMIR PHILOSOPHY</span></div>
+    </section>
+
+    <section class="contact-section section-padding" id="contact" aria-labelledby="contact-heading">
+      <div class="container contact-grid">
+        <div class="contact-copy"><p class="eyebrow eyebrow-light"><span class="line"></span> YOUR NEXT CHAPTER STARTS HERE</p><h2 id="contact-heading">Your stay begins with <em>a hello.</em></h2><p>Have a question about rooms or planning a visit? We would love to hear from you. Send a message and we will help you take the next step.</p><p class="contact-note">This is a concept website. The enquiry form opens your email app; reservations are not processed online.</p></div>
+        <form class="contact-form" id="enquiry-form">
+          <div class="form-heading">Make an enquiry <span aria-hidden="true">↗</span></div>
+          <div class="form-grid">
+            <label>Full name <input name="name" type="text" autocomplete="name" placeholder="Your name" required maxlength="100"></label>
+            <label>Email address <input name="email" type="email" autocomplete="email" placeholder="you@example.com" required maxlength="150"></label>
+          </div>
+          <label>Room preference <select name="room"><option value="General enquiry">I'm exploring my options</option><option value="Classic Room">Classic Room</option><option value="Deluxe Room">Deluxe Room</option><option value="Signature Suite">Signature Suite</option></select></label>
+          <label>Your message <textarea name="message" rows="4" placeholder="Tell us a little about your visit..." required maxlength="1500"></textarea></label>
+          <button class="button button-accent" type="submit">Prepare email enquiry <span aria-hidden="true">↗</span></button>
+          <p class="form-message" id="form-message" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
     <div class="container">
-      <div class="about-text">
-        <h2>About Albayt Al-Aamir</h2>
-        <p>Welcome to Albayt Al-Aamir, a home that celebrates the beauty of Sudanese culture and hospitality. From the warmth of the desert sun to the majesty of the Nile River, our hotel offers a unique experience filled with luxury, tradition, and a touch of Sudanese heritage. Our mission is to provide a relaxing and unforgettable stay that reflects the soul of Sudan. Discover comfort, elegance, and the charm of Sudanese hospitality.</p>
+      <div class="footer-main">
+        <div class="footer-brand"><a class="brand" href="#home"><span class="brand-mark" aria-hidden="true">A<span>✦</span></span><span class="brand-name">ALBAYT <small>AL-AAMIR</small></span></a><p>A place inspired by the warmth and enduring spirit of Sudanese hospitality.</p></div>
+        <div class="footer-nav"><h3>Explore</h3><a href="#about">Our story</a><a href="#rooms">Rooms & suites</a><a href="#experiences">Experiences</a><a href="#contact">Contact</a></div>
+        <div class="footer-nav"><h3>Say hello</h3><a href="mailto:info@albaytalaamir.com">info@albaytalaamir.com</a><p>Sudanese-inspired hospitality concept</p></div>
       </div>
-      <div class="about-img">
-        <img src="images/about.jpg" alt="Hotel front view">
-      </div>
-    </div>
-  </section>
-
-
-  <!-- Rooms Section -->
-<section class="rooms" id="rooms">
-    <div class="container">
-      <h2>Our Rooms</h2>
-      <div class="room-list">
-        <!-- Room 1: Single Bed Room -->
-        <div class="room">
-          <img src="images/room1.jpg" alt="Single Bed Room">
-          <div class="room-info">
-            <h3>Single Bed Room</h3>
-            <p>Perfect for solo travelers, this cozy room offers a comfortable single bed with all essential amenities, ideal for a restful stay.</p>
-          </div>
-        </div>
-  
-        <!-- Room 2: Double Bed Room -->
-        <div class="room">
-          <img src="images/room2.jpg" alt="Double Bed Room">
-          <div class="room-info">
-            <h3>Double Bed Room</h3>
-            <p>Designed for two adults, this spacious room features a double bed, elegant decor, and a relaxing atmosphere for couples or friends.</p>
-          </div>
-        </div>
-  
-        <!-- Room 3: Suite -->
-        <div class="room">
-          <img src="images/room3.jpg" alt="Suite">
-          <div class="room-info">
-            <h3>Luxury Suite</h3>
-            <p>Experience true comfort in our luxurious suite, featuring a separate living area, premium furnishings, and a touch of Sudanese elegance.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-<!-- Services Section -->
-<section class="services" id="services">
-    <div class="container service-container">
-      
-      <!-- Left: Text and Icons -->
-      <div class="service-text">
-        <h2>Our Services</h2>
-        <ul class="service-items">
-          <li><i class="ri-wifi-line"></i> Free High-Speed Wi-Fi</li>
-          <li><i class="ri-restaurant-line"></i> Traditional Sudanese Meals</li>
-          <li><i class="ri-bus-line"></i> Airport Pickup Service</li>
-          <li><i class="ri-building-line"></i> Cultural and Heritage Tours</li>
-        </ul>
-      </div>
-  
-      <!-- Right: Hotel Image -->
-      <div class="service-image">
-        <img src="images/swimming pool.jpg" alt="Hotel swimming pool">
-      </div>
-  
-    </div>
-  </section>
-  
-  <!-- Testimonials section -->
-<section class="stats">
-    <div class="container stats-container">
-      <div class="stat-box">
-        <h3>25+</h3>
-        <p>Rooms Available</p>
-      </div>
-      <div class="stat-box">
-        <h3>350+</h3>
-        <p>Already Booked</p>
-      </div>
-      <div class="stat-box">
-        <h3>600+</h3>
-        <p>Happy Customers</p>
-      </div>
-    </div>
-  </section>
-
-<!-- Gallery -->
-
-  <section class="banner-section">
-    <div class="banner-image">
-      <div class="banner-card">
-        <p class="date">April 2025</p>
-        <h2>Experience Albayt Alaamir</h2>
-        <button class="banner-btn">Discover More</button>
-      </div>
-    </div>
-  </section>
-  
-
-<!-- Footer Section -->
-<footer>
-    <div class="container footer-container">
-  
-      <!-- Hotel Info -->
-      <div class="footer-column">
-        <img src="images/Albayt Al-Aamir.png" class="logo"></img>
-        <p>Inspired by Sudanese heritage, our hotel offers warmth, comfort, and authenticity.</p>
-      </div>
-  
-      <!-- Quick Links -->
-      <div class="footer-column">
-        <h3>Quick Links</h3>
-        <ul class="footer-links">
-          <li><a href="#home">Home</a></li>
-          <li><a href="#about">About</a></li>
-          <li><a href="#rooms">Rooms</a></li>
-          <li><a href="#services">Services</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
-      </div>
-  
-      <!-- Contact Info -->
-      <div class="footer-column">
-        <h3>Contact Us</h3>
-        <p>Email: info@albaytalaamir.com</p>
-        <p>Phone: +249 123 4567 89</p>
-        <p>Address: Nile Street, Khartoum, Sudan</p>
-      </div>
-  
-    </div>
-    <!-- Social Media Icons -->
-<div class="footer-social">
-    <a href="#"><i class="ri-facebook-fill"></i></a>
-    <a href="#"><i class="ri-instagram-line"></i></a>
-    <a href="#"><i class="ri-twitter-x-line"></i></a>
-    <a href="#"><i class="ri-youtube-fill"></i></a>
-  </div>
-  
-
-    <!-- Bottom Footer Note -->
-    <div class="footer-bottom">
-      <p>&copy; 2025 Albayt Al-Aamir. All rights reserved.</p>
+      <div class="footer-bottom"><span>© <span id="year">2026</span> Albayt Al-Aamir. A hospitality concept.</span><a href="#top">Back to top ↑</a></div>
     </div>
   </footer>
-  
-
-
-    <script src = "script.js"></script>
 </body>
 </html>
