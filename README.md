@@ -2,7 +2,7 @@
 
 A polished, responsive **Sudanese-inspired hospitality concept** built using HTML, CSS and vanilla JavaScript. Originally created for the Tech Nexus MERN Bootcamp and refreshed with an editorial visual direction.
 
-**Live demo (default branch):** https://gafarxo.github.io/Hotel_Website/
+**Live demo (default branch):** https://gafarxo.github.io/Albayt-AlAamir-Hotel/
 
 ## What is included
 
